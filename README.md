@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Journal KB - Personal Knowledge Management System
 
-## Getting Started
+A modern personal knowledge management system that combines the natural flow of journaling with the organizational power of a knowledge base. **Write like a journal, browse like a knowledge base.**
 
-First, run the development server:
+## 🌟 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### ✅ Core Features
+- **Rich Text Editing** - TipTap editor with advanced formatting, code blocks, tables, and task lists
+- **Smart Tagging System** - AI-powered tag suggestions based on content analysis
+- **Full-Text Search** - Find entries quickly with intelligent search functionality
+- **Export Capabilities** - Export entries in Markdown, JSON, or PDF formats
+- **Entry Templates** - 8+ pre-built templates for common note types
+- **User Authentication** - Secure login system with PostgreSQL backend
+- **Dark/Light Mode** - Beautiful interface that adapts to your preference
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 📝 Entry Templates
+- **Daily Notes** - Structured daily reflection and planning
+- **Meeting Notes** - Professional meeting documentation
+- **Learning Notes** - Capture new concepts and knowledge
+- **Project Planning** - Track project progress and milestones
+- **Problem Solving** - Structured analysis and solution framework
+- **Brainstorming** - Capture and organize creative ideas
+- **Retrospectives** - Reflect on progress and improvements
+- **Research Notes** - Document findings and sources
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🏷️ Smart Tag System
+- **Content Analysis** - Automatically suggests relevant tags based on entry content
+- **Similar Tag Matching** - Finds existing tags similar to what you're typing
+- **Technical Term Recognition** - Identifies programming languages, frameworks, and concepts
+- **Tag Filtering** - Browse entries by tags with usage statistics
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 📤 Export Options
+- **Markdown Export** - Clean markdown with frontmatter metadata
+- **JSON Export** - Full data structure preservation
+- **PDF Export** - Print-ready documents with professional formatting
+- **Single or Bulk Export** - Export individual entries or entire collections
 
-## Learn More
+## 🚀 Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
+- Node.js 18+ 
+- PostgreSQL 12+
+- npm or yarn
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Installation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-## Deploy on Vercel
+2. **Set up the database**
+   ```bash
+   # Create PostgreSQL database
+   createdb journal_kb
+   
+   # Run database initialization
+   npm run init-db
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. **Configure environment variables**
+   ```bash
+   cp .env.example .env.local
+   ```
+   
+   Edit `.env.local` with your database credentials:
+   ```env
+   DATABASE_URL=postgresql://username:password@localhost:5432/journal_kb
+   JWT_SECRET=your-secure-jwt-secret
+   NEXTAUTH_SECRET=your-nextauth-secret
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## 🏗️ Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Database**: PostgreSQL
+- **Rich Text Editor**: TipTap
+- **Authentication**: Custom JWT implementation
+- **Code Highlighting**: Highlight.js with Lowlight
+
+## 🎯 Recent Updates
+
+### ✅ Completed Features
+- **Export Functionality**: Multi-format export (Markdown, JSON, PDF) with smart HTML-to-Markdown conversion
+- **Smart Tag Suggestions**: AI-powered tag recommendations based on content analysis  
+- **Entry Templates**: 8 structured templates for common note types with dynamic variables
+
+### 🚀 Next Up
+- Enhanced search with highlighting
+- Rich media support (images, files)
+- Knowledge graph visualization
+- Analytics dashboard
+- PWA/offline capabilities
+
+---
+
+**Write like a journal, browse like a knowledge base.** 📖✨
